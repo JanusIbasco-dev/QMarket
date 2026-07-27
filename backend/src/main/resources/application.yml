@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: qmarket-backend
+
+qexchange:
+  base-url: http://localhost:8081
+  ws-url: ws://localhost:8081/ws
+  timeout: 5000
+
+logging:
+  level:
+    com.qmarket: DEBUG
+    org.springframework.web.socket: INFO
