@@ -20,9 +20,9 @@ class WebSocketManager {
 
   private resolveUrl(): string {
     if (this.url) return this.url;
-    if (typeof window === 'undefined') return 'ws://localhost:8080/ws';
+    if (typeof window === 'undefined') return 'ws://localhost:8082';
     const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    this.url = process.env.NEXT_PUBLIC_WS_URL || `${protocol}//localhost:8080/ws`;
+    this.url = process.env.NEXT_PUBLIC_WS_URL || `${protocol}//localhost:8082`;
     return this.url;
   }
 

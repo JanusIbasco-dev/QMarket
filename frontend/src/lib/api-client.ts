@@ -1,6 +1,7 @@
 import { Commodity, Candle, MarketNews, MarketEvent, ServerStatus } from './types';
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080';
+// QExchange plugin's embedded REST API (port 8081 by default)
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8081';
 
 class ApiClient {
   private baseUrl: string;
